@@ -1,0 +1,5 @@
+package-as: AlchemyAssistant
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
