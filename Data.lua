@@ -331,7 +331,7 @@ ns.SOURCES = {
     [13482] = { spell = 17559, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Recipe: Transmute Air to Fire
     [12958] = { spell = 17187, vendors = { { "Alchemist Pestlezugg", { 440 }, "AH" } } },  -- Recipe: Transmute Arcanite
     [13489] = { spell = 17566, drops = { { "Lethon", { 10, 47 }, "" }, { "Emeriss", { 10, 47 }, "" }, { "Azuregos", { 16, 15532 }, "" } }, dropCount = 33, world = true, objects = { { "Large Solid Chest", {  } } } },  -- Recipe: Transmute Earth to Life
-    [13484] = { spell = 17561, vendors = { { "Meilosh", { 361 }, "H" } } },  -- Recipe: Transmute Earth to Water
+    [13484] = { spell = 17561, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Recipe: Transmute Earth to Water
     [13483] = { spell = 17560, vendors = { { "Plugger Spazzring", { 1584 }, "AH" } } },  -- Recipe: Transmute Fire to Earth
     [284871] = { spell = 1317279, drops = { { "Mazzogore", { 616 }, "60" }, { "Felguard Sentinel", { 616 }, "58-59" } } },  -- Recipe: Transmute Legionite
     [13488] = { spell = 17565, drops = { { "Ysondre", { 10, 47 }, "" }, { "Emeriss", { 10, 47 }, "" }, { "Lethon", { 10, 47 }, "" } }, dropCount = 32, world = true, objects = { { "Dark Coffer", {  } }, { "Large Solid Chest", { 28 } } } },  -- Recipe: Transmute Life to Earth

@@ -4,7 +4,7 @@
 ## Notes: Shows your next Alchemy step from 1 to 300, the herbs and vials you need, every recipe with its materials and where to learn it, and the trainers of each rank.
 ## Notes-frFR: Affiche ta prochaine étape d'Alchimie de 1 à 300, les herbes et fioles nécessaires, chaque recette avec ses composants et où l'apprendre, et les maîtres de chaque rang.
 ## Author: Aipickk
-## Version: 1.0.0
+## Version: 1.0.1
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\AlchemyAssistant\Media\Logo
