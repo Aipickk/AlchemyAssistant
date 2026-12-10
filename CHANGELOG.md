@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: Mana Well (trainer, skill 20), Fermenter (blueprint from Rath'mael, skill 140) and Alchemy Laboratory (blueprint from Ras Frostwhisper, Scholomance, skill 300; its Lich's Index Finger also drops from Ras Frostwhisper).
+- Reputations in the Camp tab: every reputation your recipes ask for, your standing, how much you still need for the highest standing asked, and how to gain it (repeatable turn-ins with the items and how many, quests and zones).
+- Recipes sold against a reputation now show how much reputation you still need, or "reached".
+- The reputation each reputation recipe asks for (Timbermaw Hold, Argent Dawn, Thorium Brotherhood, Zandalar Tribe, Cenarion Circle, Nightclaw Druids, Earthen Ring, Kirin Tor, Barkskin Burrow) is now shown, from Wowhead's WoW Forever database.
+- Shorter tab names (Step, Shopping) so the four tabs fit.
+
 ## 1.0.1
 
 - Merchant's Favor help updated for the 8 December 2026 hotfixes: the new one-time camp quests "You're Hired!" (3 more crates: 25 Favor, 3000 reputation) and "Special Deliveries" (3 Craftsman's Writs: 30 Favor, 4000 reputation), and Craftsman's Writs, now one-time quests worth 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35).

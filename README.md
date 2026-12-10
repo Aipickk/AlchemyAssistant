@@ -12,6 +12,7 @@
 - The new WoW Forever recipes sold for Merchant's Favor by Nina Surefire (Alliance) and Apothecary Durelle (Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor.
 - Opens next to the profession window when you open Alchemy, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item, recipe and zone names come from the game, so they appear in your client's language. The interface is in English and French.
+- **Camp tab**: the camp objects of the profession (Mana Well (trainer, skill 20), Fermenter (blueprint from Rath'mael, skill 140) and Alchemy Laboratory (blueprint from Ras Frostwhisper, Scholomance, skill 300; its Lich's Index Finger also drops from Ras Frostwhisper)), whether you know each one, and its materials. Below, every reputation your recipes ask for: your standing, how much you still need, and how to gain it (repeatable turn-ins with the items and how many, quests and zones). Recipes sold against a reputation also show how much you still need.
 
 ## Commands
 
@@ -62,6 +63,7 @@ The window uses Marcellus SC and Philosopher, under the SIL Open Font License (l
 - Les nouvelles recettes de WoW Forever vendues contre de la Faveur marchande par Nina Feucertain (Alliance) et l'Apothicaire Durelle (Horde) affichent leur coût en Faveur, la réputation demandée et comment gagner de la Faveur marchande.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres l'Alchimie, et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets, des recettes et des zones viennent du jeu, dans la langue de ton client. L'interface est en français et en anglais.
+- **Onglet Camp** : les objets de camp du métier (Puits de mana (maître, compétence 20), Fermenteur (plan sur Rath'mael, compétence 140) et Laboratoire d'alchimie (plan sur Ras Murmegivre, Scholomance, compétence 300 ; son Index de liche tombe aussi sur Ras Murmegivre)), si tu connais chacun, et ses composants. En dessous, chaque réputation que demandent tes recettes : où tu en es, combien il te manque et comment la gagner (objets à rendre en boucle et combien, quêtes et zones). Les recettes vendues contre une réputation indiquent aussi combien il te manque.
 
 ## Commandes
 

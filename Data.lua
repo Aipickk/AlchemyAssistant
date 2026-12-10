@@ -325,13 +325,13 @@ ns.SOURCES = {
     [250386] = { spell = 1250799, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of Ferocity
     [250374] = { spell = 1250787, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of Sages
     [250384] = { spell = 1250797, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of the Whale
-    [20012] = { spell = 24366, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Greater Dreamless Sleep
-    [20011] = { spell = 24365, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Mageblood Elixir
+    [20012] = { rep = { "Zandalar Tribe", "F" }, spell = 24366, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Greater Dreamless Sleep
+    [20011] = { rep = { "Zandalar Tribe", "R" }, spell = 24365, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Mageblood Elixir
     [250994] = { spell = 1251748, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Potion of Venomous Blood
-    [13482] = { spell = 17559, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Recipe: Transmute Air to Fire
+    [13482] = { rep = { "Argent Dawn", "H" }, spell = 17559, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Recipe: Transmute Air to Fire
     [12958] = { spell = 17187, vendors = { { "Alchemist Pestlezugg", { 440 }, "AH" } } },  -- Recipe: Transmute Arcanite
     [13489] = { spell = 17566, drops = { { "Lethon", { 10, 47 }, "" }, { "Emeriss", { 10, 47 }, "" }, { "Azuregos", { 16, 15532 }, "" } }, dropCount = 33, world = true, objects = { { "Large Solid Chest", {  } } } },  -- Recipe: Transmute Earth to Life
-    [13484] = { spell = 17561, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Recipe: Transmute Earth to Water
+    [13484] = { rep = { "Timbermaw Hold", "F" }, spell = 17561, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Recipe: Transmute Earth to Water
     [13483] = { spell = 17560, vendors = { { "Plugger Spazzring", { 1584 }, "AH" } } },  -- Recipe: Transmute Fire to Earth
     [284871] = { spell = 1317279, drops = { { "Mazzogore", { 616 }, "60" }, { "Felguard Sentinel", { 616 }, "58-59" } } },  -- Recipe: Transmute Legionite
     [13488] = { spell = 17565, drops = { { "Ysondre", { 10, 47 }, "" }, { "Emeriss", { 10, 47 }, "" }, { "Lethon", { 10, 47 }, "" } }, dropCount = 32, world = true, objects = { { "Dark Coffer", {  } }, { "Large Solid Chest", { 28 } } } },  -- Recipe: Transmute Life to Earth
@@ -347,7 +347,7 @@ ns.SOURCES = {
     [250379] = { spell = 1250792, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of Nature Power
     [250372] = { spell = 1250785, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of Wicked Regeneration
     [13493] = { spell = 17573, drops = { { "Azuregos", { 16, 15532 }, "" }, { "Emeriss", { 10, 47 }, "" }, { "Ysondre", { 10, 47 }, "" } }, dropCount = 46, world = true, objects = { { "Supply Crate", { 16593 } } } },  -- Recipe: Greater Arcane Elixir
-    [20013] = { spell = 24367, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Living Action Potion
+    [20013] = { rep = { "Zandalar Tribe", "E" }, spell = 24367, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Living Action Potion
     [250981] = { spell = 1251734, favor = { 180, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Major Spellblasting Potion
     [13492] = { spell = 17572, drops = { { "Taerar", { 10, 47 }, "" }, { "Ysondre", { 10, 47 }, "" }, { "Lethon", { 10, 47 }, "" } }, dropCount = 113, world = true, objects = { { "Solid Chest", { 139, 616 } }, { "Supply Crate", { 16593 } } } },  -- Recipe: Purification Potion
     [13497] = { spell = 17577, drops = { { "Cobalt Mageweaver", { 618 }, "57-58" } } },  -- Recipe: Greater Arcane Protection Potion
@@ -356,9 +356,9 @@ ns.SOURCES = {
     [13496] = { spell = 17576, drops = { { "Decaying Horror", { 28, 139 }, "56-57" }, { "Rotting Behemoth", { 28 }, "55-56" } } },  -- Recipe: Greater Nature Protection Potion
     [13499] = { spell = 17578, drops = { { "Dark Adept", { 139 }, "58-59" }, { "Shadowmage", { 139 }, "59-60" } } },  -- Recipe: Greater Shadow Protection Potion
     [250987] = { spell = 1251740, favor = { 240, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Major Frenzy Potion
-    [20014] = { spell = 24368, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Major Troll's Blood Elixir
+    [20014] = { rep = { "Zandalar Tribe", "H" }, spell = 24368, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Recipe: Major Troll's Blood Elixir
     [13501] = { spell = 17580, vendors = { { "Magnus Frostwake", { 28 }, "AH" } }, drops = { { "Darkmaster Gandling", { 2057 }, "61" } } },  -- Recipe: Major Mana Potion
-    [13517] = { spell = 17632, vendors = { { "Dala Fairmaw", { 616 }, "AH" } } },  -- Recipe: Alchemist's Stone
+    [13517] = { rep = { "Barkskin Burrow", "E" }, spell = 17632, vendors = { { "Dala Fairmaw", { 616 }, "AH" } } },  -- Recipe: Alchemist's Stone
     [273112] = { spell = 1263078, drops = { { "Ras Frostwhisper", { 2057 }, "62" } } },  -- Blueprint: Alchemy Laboratory
     [250387] = { spell = 1250800, favor = { 240, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of the Grizzly
     [13522] = { spell = 17638, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Gyth", { 1583 }, "62" } } },  -- Recipe: Flask of Chromatic Resistance
@@ -371,7 +371,7 @@ ns.SOURCES = {
     [13521] = { spell = 17637, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Ras Frostwhisper", { 2057 }, "62" } } },  -- Recipe: Flask of Supreme Power
     [13519] = { spell = 17635, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "General Drakkisath", { 1583 }, "" } } },  -- Recipe: Flask of the Titans
     [18257] = { spell = 22732, drops = { { "Magmadar", { 2717 }, "" }, { "Golemagg the Incinerator", { 2717 }, "" }, { "Garr", { 2717 }, "" } }, dropCount = 7 },  -- Recipe: Major Rejuvenation Potion
-    [20761] = { spell = 25146, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Recipe: Transmute Elemental Fire
+    [20761] = { rep = { "Thorium Brotherhood", "F" }, spell = 25146, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Recipe: Transmute Elemental Fire
     -- Materials
     [730] = { note = "MOB_DROP" },
     [765] = { gathered = { 215, 16593, 12, 85 } },
