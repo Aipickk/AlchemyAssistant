@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.3
+
+- Reagents updated for Blizzard's 11 December 2026 hotfixes: 26 recipes now ask for fewer herbs (flasks of the Titans, Distilled Wisdom, Supreme Power and Chromatic Resistance: 20 main herbs instead of 30, 6 instead of 10 for the second one; many elixirs and potions: 1 less herb), and the Elixir of Sages, Elixir of the Owl, Major Mender's, Major Frenzy and Major Spellblasting Potions now use a Crystal Vial instead of an Imbued Vial.
+- Leveling route, step 260-270 (Superior Mana Potion): 1 Sungrass and 1 Blindweed per potion instead of 2, so the shopping list now asks for 10 of each instead of 20.
+
 ## 1.1.2
 
 - Fix: some texts of the window still stayed empty the first time it opened after launching the game. The window now switches its texts to the game's font for an instant and back to its own font, which makes the game draw them (tested in game).
