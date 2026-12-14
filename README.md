@@ -8,6 +8,7 @@
 - Says where to get each material: the zones with the most herbs for each herb, Trade Supplies vendors for vials, monsters, elementals, Mining, Enchanting or Alchemy itself.
 - Reminds you to train the next rank when you reach it, with the Alchemy trainers of your faction who teach that rank (in WoW Forever each trainer teaches a single rank).
 - **Shopping tab**: everything you still need from your skill to 300, with what you already have in your bags (and your bank once opened). A button hides what is ready.
+- **Auction House prices**: each missing material shows what it costs at the Auction House, with the total for the current step and for the whole shopping list. Prices come from your own Auction House searches, from Gold Rush when it is installed (full scans), or from Auctionator or TSM. The tooltip shows the price of one unit, where it comes from and how old it is. Materials sold by a merchant (threads, dyes, salt, flux, vials, spices...) are left out. Can be turned off in the settings.
 - **Recipes tab**: all 176 Alchemy recipes, with the skill they need, their materials and where to learn each one: trainer, vendor and zone, monster with zone and level, quest with zone and level, container, or the special questline of the Discolored Healing Potions. Recipes you know are shown in green, and a button hides them.
 - The new WoW Forever recipes sold for Merchant's Favor by Nina Surefire (Alliance) and Apothecary Durelle (Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor.
 - Opens next to the profession window when you open Alchemy, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
@@ -18,6 +19,7 @@
 
 - `/alch`, `/alchemy` or `/alchimie`: show or hide the window
 - `/alch list` or `/alch courses`: open the shopping tab
+- **Prix à l'hôtel des ventes** : chaque composant qui manque affiche son prix à l'hôtel des ventes, avec le total pour l'étape en cours et pour toute la liste de courses. Les prix viennent de tes propres recherches à l'hôtel des ventes, de Gold Rush s'il est installé (relevés complets), ou d'Auctionator ou TSM. L'infobulle montre le prix d'une unité, d'où il vient et de quand il date. Les composants vendus par un marchand (fils, teintures, sel, flux, fioles, épices…) sont laissés de côté. Se désactive dans les réglages.
 - `/alch recipes` or `/alch recettes`: open the recipes tab
 - `/alch reset`: move the window back to its default position
 - `/alch minimap` or `/alch minicarte`: show or hide the minimap button

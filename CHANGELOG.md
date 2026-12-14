@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0
+
+English:
+- New: Auction House prices of the materials (idea from a player). Each missing material shows what it costs, with the total for the current step and for the whole shopping list.
+- Prices come from your own Auction House searches, from Gold Rush when it is installed, or from Auctionator or TSM. The tooltip shows the price of one unit, its source and its age. Materials sold by a merchant are left out.
+- New setting to hide the prices.
+- Fix: some texts of the window could still stay empty at the first opening. The fonts are now redrawn each time the window opens.
+
+Français :
+- Nouveau : prix des composants à l'hôtel des ventes (idée d'un joueur). Chaque composant qui manque affiche son coût, avec le total pour l'étape en cours et pour toute la liste de courses.
+- Les prix viennent de tes recherches à l'hôtel des ventes, de Gold Rush s'il est installé, ou d'Auctionator ou TSM. L'infobulle montre le prix d'une unité, sa source et son âge. Les composants vendus par un marchand sont laissés de côté.
+- Nouveau réglage pour masquer les prix.
+- Correction : certains textes de la fenêtre pouvaient encore rester vides à la première ouverture. Les polices sont maintenant redessinées à chaque ouverture de la fenêtre.
+
 ## 1.1.3
 
 - Reagents updated for Blizzard's 11 December 2026 hotfixes: 26 recipes now ask for fewer herbs (flasks of the Titans, Distilled Wisdom, Supreme Power and Chromatic Resistance: 20 main herbs instead of 30, 6 instead of 10 for the second one; many elixirs and potions: 1 less herb), and the Elixir of Sages, Elixir of the Owl, Major Mender's, Major Frenzy and Major Spellblasting Potions now use a Crystal Vial instead of an Imbued Vial.
