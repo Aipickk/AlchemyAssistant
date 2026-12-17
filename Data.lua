@@ -365,10 +365,10 @@ ns.SOURCES = {
     [250387] = { spell = 1250800, favor = { 240, "H" }, vendors = { { "Apothecary Durelle", { 17 }, "H" }, { "Nina Surefire", { 44 }, "A" } } },  -- Recipe: Elixir of the Grizzly
     [13522] = { spell = 17638, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Gyth", { 1583 }, "62" } } },  -- Recipe: Flask of Chromatic Resistance
     [13520] = { spell = 17636, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Grand Crusader Dathrohan", { 2017 }, "62" }, { "Balnazzar", { 2017 }, "" } } },  -- Recipe: Flask of Distilled Wisdom
-    [274277] = { spell = 1293559, note = "SOURCE_UNKNOWN" },  -- Recipe: Flask of Natural Accuracy
-    [274278] = { spell = 1293560, note = "SOURCE_UNKNOWN" },  -- Recipe: Flask of Natural Aggression
-    [274279] = { spell = 1293561, note = "SOURCE_UNKNOWN" },  -- Recipe: Flask of Natural Precision
-    [274280] = { spell = 1293562, note = "SOURCE_UNKNOWN" },  -- Recipe: Flask of Natural Swiftness
+    [274277] = { spell = 1293559, quests = { { "A Useful Concoction", 96404, 616, 60, 0 } }, note = "NATURE_FLASK_QUEST" },  -- Recipe: Flask of Natural Accuracy
+    [274278] = { spell = 1293560, quests = { { "A Useful Concoction", 96404, 616, 60, 0 } }, note = "NATURE_FLASK_QUEST" },  -- Recipe: Flask of Natural Aggression
+    [274279] = { spell = 1293561, quests = { { "A Useful Concoction", 96404, 616, 60, 0 } }, note = "NATURE_FLASK_QUEST" },  -- Recipe: Flask of Natural Precision
+    [274280] = { spell = 1293562, quests = { { "A Useful Concoction", 96404, 616, 60, 0 } }, note = "NATURE_FLASK_QUEST" },  -- Recipe: Flask of Natural Swiftness
     [13518] = { spell = 17634, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Emeriss", { 10, 47 }, "" }, { "Azuregos", { 16, 15532 }, "" }, { "Taerar", { 10, 47 }, "" } }, dropCount = 46, world = true, objects = { { "Large Solid Chest", {  } }, { "Large Mithril Bound Chest", {  } } } },  -- Recipe: Flask of Petrification
     [13521] = { spell = 17637, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "Ras Frostwhisper", { 2057 }, "62" } } },  -- Recipe: Flask of Supreme Power
     [13519] = { spell = 17635, vendors = { { "Pix Xizzix", { 33 }, "AH" } }, drops = { { "General Drakkisath", { 1583 }, "" } } },  -- Recipe: Flask of the Titans

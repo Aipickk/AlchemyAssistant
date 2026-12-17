@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0
+
+English:
+- The four Natural Flask recipes (Accuracy, Aggression, Precision, Swiftness) now show their source: the quest A Useful Concoction, given by Aisarra Nightmeadow in the inn of the Summit of Eternity, Mount Hyjal (71.0, 51.2). You need Friendly with the Guardians of Hyjal and Alchemy 300, and you choose one of the four recipes (Wowhead, 16 December 2026).
+- What's new window: after each update, the changes open once at login (never in combat, nothing on a fresh install). "Don't show again" box, and /alch news opens it again.
+
+Français :
+- Les quatre recettes de flacons naturels (Flask of Natural Accuracy, Aggression, Precision et Swiftness) indiquent maintenant leur source : la quête A Useful Concoction, donnée par Aisarra Nightmeadow dans l'auberge du sommet de l'Éternité, au mont Hyjal (71.0, 51.2). Il faut être Amical avec les Gardiens d'Hyjal et avoir 300 en Alchimie, et on choisit une des quatre recettes (Wowhead, 16 décembre 2026).
+- Fenêtre des nouveautés : après chaque mise à jour, les changements s'ouvrent une fois à la connexion (jamais en combat, rien sur une installation neuve). Case « Ne plus afficher », et /alch nouveautes la rouvre.
+
 ## 1.2.0
 
 English:
